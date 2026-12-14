@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Carol Almanza — Ingeniera de Producción y Análisis de Datos</title>
+  <desc id="desc">Banner profesional en tonos azul marino y turquesa con un gráfico de datos abstracto.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b172a"/>
+      <stop offset="1" stop-color="#123b50"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#b8d7e5" opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#dots)"/>
+  <path d="M0 265 C210 215 340 310 520 254 S820 172 1010 235 S1170 270 1280 190 V320 H0Z" fill="#07111f" opacity="0.42"/>
+  <rect x="72" y="72" width="5" height="176" rx="2.5" fill="url(#accent)"/>
+  <text x="104" y="126" fill="#e8f3f8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" letter-spacing="3">INGENIERÍA · PROCESOS · DATOS</text>
+  <text x="100" y="190" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">Carol Almanza</text>
+  <text x="104" y="232" fill="#c4d9e3" font-family="Arial, Helvetica, sans-serif" font-size="24">Ingeniera de Producción | En desarrollo en Análisis de Datos</text>
+  <g transform="translate(930 72)" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 162 H280 M12 162 V10" stroke="#9db9c8" stroke-opacity="0.4" stroke-width="2"/>
+    <path d="M28 132 L82 104 L130 116 L180 65 L226 82 L270 28" stroke-width="5"/>
+    <path d="M28 132 L82 104 L130 116 L180 65 L226 82 L270 28 V162 H28Z" fill="url(#accent)" fill-opacity="0.1" stroke="none"/>
+    <g fill="#102f42" stroke-width="4">
+      <circle cx="28" cy="132" r="7"/><circle cx="82" cy="104" r="7"/><circle cx="130" cy="116" r="7"/>
+      <circle cx="180" cy="65" r="7"/><circle cx="226" cy="82" r="7"/><circle cx="270" cy="28" r="7"/>
+    </g>
+    <path d="M38 190 H72 V218 H38Z M92 176 H126 V218 H92Z M146 154 H180 V218 H146Z M200 130 H234 V218 H200Z" fill="#38bdf8" fill-opacity="0.68" stroke="none"/>
+  </g>
+  <circle cx="1195" cy="62" r="3" fill="#5eead4" opacity="0.8"/>
+  <circle cx="1220" cy="90" r="2" fill="#38bdf8" opacity="0.8"/>
+  <circle cx="1164" cy="104" r="2" fill="#e8f3f8" opacity="0.7"/>
+</svg>
